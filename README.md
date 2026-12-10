@@ -1,1 +1,5 @@
-# andra & zalffa\n\nWebsite couple responsif. File HTML, CSS, dan JavaScript dipisah.\n\nIsi: intro/loading, musik setelah mulai, navigasi bawah, galeri 4 foto, timeline cerita, kuis hubungan, mini games memory match, dan music room.\n\nBuka index.html atau deploy folder ini sebagai static site di Vercel. Jangan pisahkan folder assets.\n
+# andra & zalffa ♡
+
+Website multi-halaman dengan bunga jatuh, intro/loading, musik setelah masuk, galeri, timeline, kuis, 5 mini game/fitur, dan surat.
+
+Tambahkan foto ke assets/foto-1.jpg hingga foto-4.jpg dan lagu ke assets/separuh-aku.mp3. Deploy ke Vercel dengan framework Other dan output directory `.`.
