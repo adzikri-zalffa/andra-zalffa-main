@@ -41,3 +41,42 @@ let quizIndex=0,quizScore=0,quizChosen=false;
 function renderQuiz(){const q=quizData[quizIndex];$('quiz-step').textContent='QUESTION '+String(quizIndex+1).padStart(2,'0')+' / 05';$('quiz-question').textContent=q.q;$('quiz-count').textContent=quizScore+'/5';$('quiz-progress').style.width=((quizIndex+1)*20)+'%';$('quiz-feedback').textContent='Pick the answer that feels right.';$('quiz-next').disabled=true;$('quiz-next').textContent=quizIndex===4?'SEE RESULT →':'NEXT QUESTION →';quizChosen=false;$('quiz-options').innerHTML='';q.a.forEach((answer,i)=>{const b=document.createElement('button');b.className='quiz-option';b.textContent=answer;b.onclick=()=>{if(quizChosen)return;quizChosen=true;const good=i===q.correct;if(good)quizScore++;b.classList.add(good?'correct':'wrong');$('quiz-count').textContent=quizScore+'/5';$('quiz-feedback').textContent=q.why;if(!good)$('quiz-options').children[q.correct].classList.add('correct');$('quiz-next').disabled=false};$('quiz-options').append(b)})}
 $('quiz-next').addEventListener('click',()=>{if(!quizChosen)return;if(quizIndex===4){$('quiz-question').textContent=quizScore===5?'Perfect memory. You know our story by heart!':'That was sweet. Now you know our story even better.';$('quiz-options').innerHTML='';$('quiz-feedback').textContent='Your score: '+quizScore+' out of 5. ♡';$('quiz-next').textContent='PLAY AGAIN ↻';$('quiz-next').onclick=()=>{quizIndex=0;quizScore=0;renderQuiz()};$('quiz-next').disabled=false;return}quizIndex++;renderQuiz()});
 renderQuiz();
+
+/* Daily reminder: fresh small prompts */
+const dailyIdeas=[
+"Hal kecil hari ini juga bisa jadi kenangan yang nanti kita rindukan.",
+"Kirim satu foto random dari harimu. Biar tetap ikut hadir di hari satu sama lain.",
+"Nggak perlu acara besar. Kadang ngobrol sebentar sudah cukup.",
+"Ingat satu hal lucu yang pernah kalian alami, lalu ceritakan lagi.",
+"Luangkan waktu tanpa buru-buru. Hadir sepenuhnya itu hadiah kecil."
+];
+$('daily-shuffle')?.addEventListener('click',()=>{const current=$('daily-line').textContent;let next=dailyIdeas[Math.floor(Math.random()*dailyIdeas.length)];if(next===current)next=dailyIdeas[(dailyIdeas.indexOf(next)+1)%dailyIdeas.length];$('daily-line').textContent=next;});
+/* This-or-that mini game */
+const eitherQuestions=[
+["Sunset date or midnight drive?","SUNSET DATE","MIDNIGHT DRIVE"],
+["Movie night or playing games?","MOVIE NIGHT","PLAYING GAMES"],
+["Sweet messages or surprise calls?","SWEET MESSAGES","SURPRISE CALLS"],
+["Beach walk or cozy cafe?","BEACH WALK","COZY CAFE"],
+["Matching outfits or matching playlists?","MATCHING OUTFITS","MATCHING PLAYLISTS"],
+["Take photos or live in the moment?","TAKE PHOTOS","LIVE THE MOMENT"],
+["Cook something or order your favourite food?","COOK TOGETHER","ORDER FOOD"],
+["Plan everything or go spontaneous?","MAKE A PLAN","BE SPONTANEOUS"]
+];
+let eitherIndex=0,eitherChoice='';
+function showEither(){const q=eitherQuestions[eitherIndex];$('either-count').textContent='PICK '+String(eitherIndex+1).padStart(2,'0')+' / 08';$('either-question').textContent=q[0];$('either-a').textContent=q[1];$('either-b').textContent=q[2];$('either-result').textContent='Pilih satu, lalu bandingkan jawaban kalian.';eitherChoice='';}
+function chooseEither(choice){eitherChoice=choice;$('either-result').textContent='Pilihanmu: '+(choice===0?eitherQuestions[eitherIndex][1]:eitherQuestions[eitherIndex][2])+'. Coba tanyakan pilihan Zalffa juga ♡';}
+$('either-a')?.addEventListener('click',()=>chooseEither(0));$('either-b')?.addEventListener('click',()=>chooseEither(1));
+$('either-next')?.addEventListener('click',()=>{eitherIndex=(eitherIndex+1)%eitherQuestions.length;showEither()});showEither();
+/* Random date planner */
+const dateIdeas=[
+["☾","Night drive & playlist","Putar lagu favorit, cari suasana malam yang tenang, lalu ngobrol tanpa buru-buru."],
+["✿","Mini photo walk","Jalan santai dan ambil tiga foto kecil yang ingin kalian simpan."],
+["♡","Favourite snack date","Beli camilan favorit, duduk bareng, dan cerita soal hari masing-masing."],
+["♫","Two-song exchange","Pilih dua lagu untuk satu sama lain dan ceritakan alasan memilihnya."],
+["☕","Cafe corner","Cari minuman favorit dan ngobrol tentang hal-hal random."],
+["✦","Memory rewind","Lihat foto lama, pilih yang paling lucu, lalu ceritakan ulang momennya."],
+["∞","Plan a tiny adventure","Pilih satu tempat sederhana yang belum pernah kalian datangi bersama."]
+];
+let lastDate=-1;
+function newDateIdea(){let n=Math.floor(Math.random()*dateIdeas.length);if(n===lastDate)n=(n+1)%dateIdeas.length;lastDate=n;const d=dateIdeas[n];$('date-idea-icon').textContent=d[0];$('date-idea-title').textContent=d[1];$('date-idea-desc').textContent=d[2]}
+$('date-next')?.addEventListener('click',newDateIdea);newDateIdea();
