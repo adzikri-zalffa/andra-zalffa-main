@@ -1,45 +1,113 @@
 <!doctype html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#21151c"><meta name="description" content="A little archive of Andra and Zalffa.">
-<title>Andra & Zalffa — The Private Edition</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff0f4">
+<meta name="description" content="A little universe made for Andra & Zalffa.">
+<title>Andra & Zalffa — our little universe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
 <div id="petals" aria-hidden="true"></div>
-<section id="intro" class="intro">
-  <div class="intro-top"><span>THE PRIVATE EDITION</span><span>EST. 05—10—26</span></div>
-  <div class="intro-center"><div class="monogram">A<span>&</span>Z</div><p class="eyebrow">A STORY WRITTEN BY TWO</p><h1>Andra <i>&</i><br>Zalffa<span class="period">.</span></h1><p class="intro-copy">some moments become memories.<br>some people become home.</p><button id="enter" class="primary">ENTER OUR WORLD <span>↗</span></button></div>
-  <div class="intro-bottom"><span>MADE WITH LOVE, IN EVERY DETAIL</span><span>01 / 06</span></div>
+<section id="intro" class="intro-screen">
+  <div class="intro-stars">✦　♡　✦</div>
+  <div class="intro-card">
+    <div class="seal">A <i>&</i> Z</div>
+    <p class="kicker">A LITTLE WORLD FOR TWO</p>
+    <h1>Andra <i>&</i><br>Zalffa<span>.</span></h1>
+    <p class="intro-note">somewhere between a thousand people,<br>we found each other.</p>
+    <button id="enter" class="button button-dark">OPEN OUR STORY <span>↗</span></button>
+    <small class="intro-date">EST. 05 OCTOBER 2026 · 7 PM</small>
+  </div>
+  <div class="intro-bottom"><span>MADE WITH LOVE</span><span>SCROLL LESS, FEEL MORE ♡</span></div>
 </section>
-<section id="loading" class="loading hidden"><div class="loader-mark">A<span>&</span>Z</div><p>curating our little universe</p><div class="bar"><i></i></div></section>
+<section id="loading" class="loading-screen hidden"><div class="loader-heart">♡</div><p>opening our little universe...</p><div class="loader-line"><i></i></div></section>
 <div id="app" class="hidden">
-<header class="topbar"><a class="brand" href="#" data-page="home"><span class="brand-mark">A<span>&</span>Z</span><span class="brand-caption">THE ANDRA & ZALFFA ARCHIVE</span></a><div class="top-right"><span class="edition">VOL. 01 · FOREVER</span><button id="music" class="music-toggle"><span class="sound-dot"></span> MUSIC</button></div></header>
+<header class="site-header">
+  <a class="wordmark" href="#" data-page="home"><span class="wordmark-icon">a<span>&</span>z</span><span>OUR LITTLE UNIVERSE</span></a>
+  <div class="header-actions"><span class="header-date">05 · 10 · 26</span><button id="music" class="music-pill"><span class="music-led"></span><span id="music-label">MUSIC OFF</span></button></div>
+</header>
 <main>
 <section class="page active" id="home">
   <div class="hero">
-    <div class="hero-copy"><p class="eyebrow">CHAPTER 01 <span>—</span> THE BEGINNING</p><h2>A little<br>more <i>us.</i></h2><p class="hero-desc">Di antara hal-hal sederhana, ada satu cerita yang ingin kita simpan lebih lama.</p><button class="text-link" data-go="story">DISCOVER OUR STORY <span>↗</span></button><div class="hero-index"><span>01</span><span class="index-line"></span><span>04</span></div></div>
-    <div class="hero-visual"><div class="hero-frame"><img src="assets/gallery-01.jpg" alt="Kenangan Andra dan Zalffa" onerror="this.closest('.hero-frame').classList.add('image-error')"><span class="frame-label">A MOMENT TO KEEP</span></div><div class="floating-note">you & me<br><i>always.</i></div></div>
+    <div class="hero-copy">
+      <span class="eyebrow"><i>✿</i> CHAPTER ONE · THE BEGINNING</span>
+      <h2>Every love story<br>has its <em>little magic.</em></h2>
+      <p>Dan entah bagaimana, di antara banyak hal sederhana, kita menemukan cerita yang ingin terus kita jaga.</p>
+      <div class="hero-actions"><button class="button button-dark" data-go="story">OUR STORY <span>↗</span></button><button class="round-link" data-go="gallery" aria-label="Open gallery">↓</button></div>
+      <div class="hero-caption"><span>ANDRA + ZALFFA</span><span>A STORY STILL UNFOLDING</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="photo-main"><img src="assets/gallery-01.jpg" alt="Kenangan Andra dan Zalffa" onerror="this.parentElement.classList.add('photo-missing')"><span class="photo-sticker">my favorite<br><i>person ♡</i></span></div>
+      <div class="photo-small"><img src="assets/gallery-02.jpg" alt="Kenangan bersama" onerror="this.parentElement.classList.add('photo-missing')"></div>
+      <span class="hero-doodle doodle-one">✿</span><span class="hero-doodle doodle-two">♡</span>
+      <div class="hero-note">you make<br>ordinary days<br><i>feel golden.</i></div>
+    </div>
   </div>
-  <div class="date-strip"><div><span class="eyebrow">THE DAY IT ALL BEGAN</span><strong>05 <i> / </i> 10 <i> / </i> 2026</strong></div><div class="date-divider"></div><div><span class="eyebrow">A LITTLE AFTER</span><strong>07:00 <small>PM</small></strong></div><p>our favorite beginning.</p></div>
-  <div class="section-heading"><div><p class="eyebrow">INSIDE OUR UNIVERSE</p><h3>Little things, <i>big feelings.</i></h3></div><span class="section-count">02 — 05</span></div>
-  <div class="feature-grid">
-    <button data-go="story" class="feature-card card-story"><span class="feature-no">01 / STORY</span><span class="feature-icon">↗</span><strong>The chapters<br>that made us.</strong><small>OUR STORY</small></button>
-    <button data-go="gallery" class="feature-card card-gallery"><span class="feature-no">02 / GALLERY</span><span class="feature-icon">↗</span><strong>Frames worth<br>keeping.</strong><small>OUR MEMORIES</small></button>
-    <button data-go="quiz" class="feature-card card-quiz"><span class="feature-no">03 / QUIZ</span><span class="feature-icon">↗</span><strong>How well do<br>you know us?</strong><small>THE LITTLE QUIZ</small></button>
-    <button data-go="games" class="feature-card card-games"><span class="feature-no">04 / PLAYROOM</span><span class="feature-icon">↗</span><strong>A little play<br>never hurts.</strong><small>LET'S PLAY</small></button>
+  <div class="counter-band">
+    <div class="counter-title"><span class="eyebrow">TIME WITH MY FAVORITE HUMAN</span><h3>Since the day <i>we began.</i></h3></div>
+    <div class="counter" id="relationship-timer"><div><strong id="days">000</strong><small>DAYS</small></div><b>:</b><div><strong id="hours">00</strong><small>HOURS</small></div><b>:</b><div><strong id="minutes">00</strong><small>MINUTES</small></div><b>:</b><div><strong id="seconds">00</strong><small>SECONDS</small></div></div>
+    <span class="counter-flower">✿</span>
   </div>
-  <div class="music-card"><div class="vinyl">♫</div><div><span class="eyebrow">NOW IN OUR LITTLE WORLD</span><strong>Separuh Aku</strong><small>NOAH · THE SOUNDTRACK</small></div><button id="play" aria-label="play or pause">▶</button></div>
+  <div class="section-intro"><div><span class="eyebrow">A FEW LITTLE WORLDS</span><h3>Made of <i>you & me.</i></h3></div><p>Small things, sweet memories,<br>and a whole lot of us.</p></div>
+  <div class="portal-grid">
+    <button class="portal portal-story" data-go="story"><span>01 / OUR STORY</span><b>How it all<br><i>started.</i></b><small>TURN THE PAGE ↗</small><i class="portal-flower">✿</i></button>
+    <button class="portal portal-gallery" data-go="gallery"><span>02 / MEMORIES</span><b>Little moments,<br><i>kept forever.</i></b><small>OPEN THE ALBUM ↗</small><i class="portal-flower">♡</i></button>
+    <button class="portal portal-quiz" data-go="quiz"><span>03 / THE QUIZ</span><b>Do you know<br><i>our story?</i></b><small>LET'S FIND OUT ↗</small><i class="portal-flower">✧</i></button>
+    <button class="portal portal-play" data-go="games"><span>04 / PLAYROOM</span><b>A little fun<br><i>for us.</i></b><small>COME PLAY ↗</small><i class="portal-flower">୨୧</i></button>
+  </div>
+  <div class="track-card"><div class="record"><span>♫</span></div><div class="track-info"><span class="eyebrow">A SONG FOR THIS LITTLE WORLD</span><strong>Separuh Aku</strong><small>NOAH · OUR SOUNDTRACK</small></div><button id="play" class="play-button" aria-label="Play or pause music">▶</button><div class="equalizer"><i></i><i></i><i></i><i></i><i></i></div></div>
 </section>
-<section class="page inner-page" id="story"><div class="page-kicker">THE ARCHIVE / 01</div><p class="eyebrow">A STORY IN LITTLE CHAPTERS</p><h2>It started<br>with <i>something small.</i></h2><p class="page-lead">Tidak ada yang benar-benar direncanakan. Tahu-tahu, hal sederhana berubah jadi cerita yang berarti.</p><div class="timeline"><article><span>01</span><div><small>THE FIRST MEETING</small><h3>Just a little joke.</h3><p>Pertama kali bertemu saat bercanda di kelas.</p></div></article><article><span>02</span><div><small>GETTING CLOSER</small><h3>One more game?</h3><p>Mulai dekat karena sering bermain game online bersama.</p></div></article><article><span>03</span><div><small>THE FIRST MOVE</small><h3>A little courage.</h3><p>Andra yang lebih dulu mendekati.</p></div></article><article><span>04</span><div><small>THE CONFESSION</small><h3>Words from the heart.</h3><p>Andra juga yang lebih dulu menyatakan perasaan.</p></div></article><article><span>05</span><div><small>OUR DATE</small><h3>And so, it began.</h3><p>5 Oktober 2026 · pukul 19.00.</p></div></article></div></section>
-<section class="page inner-page" id="gallery"><div class="page-kicker">THE ARCHIVE / 02</div><p class="eyebrow">THE MOMENTS WE KEEP</p><h2>Collected<br><i>memories.</i></h2><p class="page-lead">Empat potongan kecil dari cerita yang masih terus berjalan.</p><div class="gallery"><figure><img src="assets/gallery-01.jpg" alt="Kenangan 01" loading="lazy"><figcaption><span>FIG. 01</span> a favorite frame</figcaption></figure><figure><img src="assets/gallery-02.jpg" alt="Kenangan 02" loading="lazy"><figcaption><span>FIG. 02</span> just the two of us</figcaption></figure><figure><img src="assets/gallery-03.jpg" alt="Kenangan 03" loading="lazy"><figcaption><span>FIG. 03</span> little forever</figcaption></figure><figure><img src="assets/gallery-04.jpg" alt="Kenangan 04" loading="lazy"><figcaption><span>FIG. 04</span> another page</figcaption></figure></div></section>
-<section class="page inner-page" id="quiz"><div class="page-kicker">THE ARCHIVE / 03</div><p class="eyebrow">A TEST OF LITTLE DETAILS</p><h2>How much do<br><i>you remember?</i></h2><p class="page-lead">Enam pertanyaan tentang awal cerita kita. Jangan asal pilih.</p><div class="panel quiz-panel"><div class="quiz-top"><span id="qcount">QUESTION 01 / 06</span><span>♡</span></div><h3 id="question"></h3><div id="answers"></div><p id="feedback"></p><button id="next" class="primary hidden">NEXT QUESTION <span>↗</span></button></div></section>
-<section class="page inner-page" id="games"><div class="page-kicker">THE ARCHIVE / 04</div><p class="eyebrow">A SMALL ROOM FOR FUN</p><h2>Play a little,<br><i>stay a while.</i></h2><p class="page-lead">Selingan kecil di antara banyak cerita.</p><div class="panel"><span class="eyebrow">01 / A LITTLE TRIVIA</span><h3>What's Andra's favorite?</h3><p>Makanan kesukaan Andra apa?</p><div id="food"><button data-food="no">nasi goreng</button><button data-food="yes">mi ayam chitato dan yogurt</button><button data-food="no">ayam geprek</button></div><p id="foodresult" class="result"></p></div><div class="panel"><span class="eyebrow">02 / MEMORY MATCH</span><h3>Find the pairs.</h3><p>Temukan empat pasangan simbol yang sama.</p><div id="memory"></div><p id="moves" class="result">moves: 0</p><button id="reset" class="outline-btn">SHUFFLE AGAIN ↻</button></div><div class="panel"><span class="eyebrow">03 / PICK A HEART</span><h3>A note for today.</h3><p>Pilih satu hati untuk membuka pesan kecil.</p><div id="hearts"><button>♡</button><button>♡</button><button>♡</button></div><p id="heartresult" class="result"></p></div><div class="panel"><span class="eyebrow">04 / YOUR MOOD</span><h3>How's your day?</h3><div id="moods"><button>☀ happy</button><button>♡ kangen</button><button>☁ capek</button></div><p id="moodresult" class="result"></p></div><div class="panel"><span class="eyebrow">05 / QUICK REFLEX</span><h3>Catch the moment.</h3><p>Tekan tombol saat warnanya berubah.</p><button id="reaction" class="primary">START CHALLENGE</button><p id="reactionresult" class="result"></p></div></section>
-<section class="page inner-page" id="letter"><div class="page-kicker">THE ARCHIVE / 05</div><p class="eyebrow">A NOTE, JUST FOR YOU</p><h2>Dear <i>Zalffa.</i></h2><div class="letter"><span class="letter-mark">“</span><p>buat zalffa, makasih udah jadi bagian dari hari-hari andra. dari bercanda di kelas, mabar bareng, sampai akhirnya kita punya cerita sendiri. semoga masih banyak halaman yang bisa kita isi bareng.</p><p>semoga hal-hal sederhana selalu punya cara untuk bikin kita bahagia. dan semoga cerita ini terus punya halaman baru.</p><strong>aku sayang kamu, zalffa.</strong><small>WITH LOVE, ANDRA ♡</small></div></section>
+<section class="page inner-page" id="story">
+  <div class="page-heading"><span class="eyebrow">THE FIRST CHAPTER · 01</span><h2>It was never<br>just <i>a coincidence.</i></h2><p>Some stories begin quietly. Ours began with a little joke, a few games, and a feeling that kept growing.</p></div>
+  <div class="story-layout"><div class="story-photo"><img src="assets/gallery-03.jpg" alt="A memory of us" loading="lazy" onerror="this.parentElement.classList.add('photo-missing')"><span>THE TWO OF US · FIG 01</span></div><div class="timeline">
+    <article><b>01</b><div><small>THE FIRST HELLO</small><h3>A little joke.</h3><p>Pertama kali bertemu saat bercanda di kelas.</p></div></article>
+    <article><b>02</b><div><small>GETTING CLOSER</small><h3>One more game?</h3><p>Mulai dekat karena sering bermain game online bersama.</p></div></article>
+    <article><b>03</b><div><small>THE FIRST MOVE</small><h3>A little courage.</h3><p>Andra yang lebih dulu mendekati.</p></div></article>
+    <article><b>04</b><div><small>THE CONFESSION</small><h3>Words from the heart.</h3><p>Andra juga yang lebih dulu menyatakan perasaan.</p></div></article>
+    <article><b>05</b><div><small>OUR DAY</small><h3>And so, it began.</h3><p>5 Oktober 2026 · pukul 19.00.</p></div></article>
+  </div></div>
+  <div class="quote-strip">“The best part of my day is knowing <i>you're in it.</i>” <span>♡</span></div>
+</section>
+<section class="page inner-page" id="gallery">
+  <div class="page-heading"><span class="eyebrow">THE SECOND CHAPTER · 02</span><h2>Little frames,<br><i>big feelings.</i></h2><p>Empat potongan kecil dari cerita yang masih terus berjalan. Setiap foto punya tempatnya sendiri.</p></div>
+  <div class="memory-grid">
+    <figure class="memory memory-tall"><img src="assets/gallery-01.jpg" alt="Kenangan pertama" loading="lazy" onerror="this.parentElement.classList.add('photo-missing')"><figcaption><span>01</span> a favorite moment <i>♡</i></figcaption></figure>
+    <figure class="memory memory-offset"><img src="assets/gallery-02.jpg" alt="Kenangan kedua" loading="lazy" onerror="this.parentElement.classList.add('photo-missing')"><figcaption><span>02</span> just the two of us <i>♡</i></figcaption></figure>
+    <figure class="memory"><img src="assets/gallery-03.jpg" alt="Kenangan ketiga" loading="lazy" onerror="this.parentElement.classList.add('photo-missing')"><figcaption><span>03</span> little forever <i>♡</i></figcaption></figure>
+    <figure class="memory memory-offset"><img src="assets/gallery-04.jpg" alt="Kenangan keempat" loading="lazy" onerror="this.parentElement.classList.add('photo-missing')"><figcaption><span>04</span> another page <i>♡</i></figcaption></figure>
+  </div>
+  <p class="gallery-footnote">FOUR MOMENTS. A MILLION FEELINGS. <span>✿</span></p>
+</section>
+<section class="page inner-page" id="quiz">
+  <div class="page-heading"><span class="eyebrow">THE THIRD CHAPTER · 03</span><h2>How well do<br><i>you know us?</i></h2><p>Enam pertanyaan kecil tentang awal cerita kita. Jawab dengan hati-hati, ya.</p></div>
+  <div class="quiz-card"><div class="quiz-meta"><span id="qcount">QUESTION 01 / 06</span><span>♡ &nbsp; JUST FOR FUN</span></div><div class="quiz-progress"><i id="quiz-progress"></i></div><div class="quiz-spark">✿</div><h3 id="question"></h3><div id="answers" class="answer-list"></div><p id="feedback" class="feedback" aria-live="polite"></p><button id="next" class="button button-dark hidden">NEXT QUESTION <span>↗</span></button></div>
+</section>
+<section class="page inner-page" id="games">
+  <div class="page-heading"><span class="eyebrow">THE FOURTH CHAPTER · 04</span><h2>Stay a little,<br><i>play a little.</i></h2><p>Ruang kecil untuk ketawa, mengingat hal random, dan saling mengenal lebih jauh.</p></div>
+  <div class="game-grid">
+    <article class="game-card"><span class="game-number">01 / TRIVIA</span><h3>Andra's favorite?</h3><p>Makanan kesukaan Andra apa?</p><div id="food" class="choice-row"><button data-food="no">nasi goreng</button><button data-food="yes">mi ayam chitato dan yogurt</button><button data-food="no">ayam geprek</button></div><p id="foodresult" class="game-result"></p></article>
+    <article class="game-card"><span class="game-number">02 / MEMORY MATCH</span><h3>Find the pairs.</h3><p>Temukan empat pasangan simbol yang sama.</p><div id="memory-board" class="memory-board"></div><p id="moves" class="game-result">moves: 0</p><button id="reset" class="small-button">SHUFFLE AGAIN ↻</button></article>
+    <article class="game-card"><span class="game-number">03 / A LITTLE NOTE</span><h3>Pick a heart.</h3><p>Pilih satu hati untuk membuka pesan kecil.</p><div id="hearts" class="heart-picks"><button>♡</button><button>♡</button><button>♡</button></div><p id="heartresult" class="game-result"></p></article>
+    <article class="game-card"><span class="game-number">04 / YOUR MOOD</span><h3>How's your day?</h3><p>Pilih yang paling menggambarkan harimu.</p><div id="moods" class="mood-picks"><button>☀ happy</button><button>♡ kangen</button><button>☁ capek</button></div><p id="moodresult" class="game-result"></p></article>
+    <article class="game-card game-wide"><span class="game-number">05 / QUICK REFLEX</span><h3>Catch the moment.</h3><p>Tekan tombol saat berubah menjadi pink terang. Jangan terlalu cepat!</p><button id="reaction" class="button button-dark">START CHALLENGE <span>↗</span></button><p id="reactionresult" class="game-result"></p></article>
+  </div>
+</section>
+<section class="page inner-page" id="letter">
+  <div class="page-heading"><span class="eyebrow">THE LAST CHAPTER · 05</span><h2>A little note<br><i>for you.</i></h2><p>Untuk seseorang yang membuat hal sederhana terasa lebih berarti.</p></div>
+  <div class="letter-wrap"><div class="letter-card"><span class="letter-top">TO MY FAVORITE PERSON · ♡</span><div class="letter-flower">✿</div><h3>Dear <i>Zalffa.</i></h3><p>buat zalffa, makasih udah jadi bagian dari hari-hari andra. dari bercanda di kelas, mabar bareng, sampai akhirnya kita punya cerita sendiri.</p><p>semoga masih banyak halaman yang bisa kita isi bareng. semoga hal-hal sederhana selalu punya cara untuk bikin kita bahagia, dan semoga cerita ini terus punya halaman baru.</p><strong>aku sayang kamu, zalffa.</strong><small>WITH LOVE, ANDRA ♡</small></div></div>
+  <div class="ending"><div class="lily">✿</div><p>and this is only the beginning.</p><h3>aku sayang kamu, Zalffa.<br><i>dari Andra.</i></h3><span>FOREVER HAS A NICE RING TO IT ♡</span></div>
+</section>
 </main>
-<nav class="bottom-nav"><button data-page="home" class="active"><span>⌂</span><small>HOME</small></button><button data-page="story"><span>✳</span><small>STORY</small></button><button data-page="gallery"><span>▧</span><small>GALLERY</small></button><button data-page="quiz"><span>♡</span><small>QUIZ</small></button><button data-page="games"><span>✣</span><small>PLAY</small></button><button data-page="letter"><span>✉</span><small>LETTER</small></button></nav>
+<nav class="bottom-nav" aria-label="Main navigation"><button data-page="home" class="active"><span>⌂</span><small>HOME</small></button><button data-page="story"><span>✿</span><small>STORY</small></button><button data-page="gallery"><span>▧</span><small>PHOTOS</small></button><button data-page="quiz"><span>♡</span><small>QUIZ</small></button><button data-page="games"><span>✧</span><small>PLAY</small></button><button data-page="letter"><span>✉</span><small>LETTER</small></button></nav>
 <audio id="audio" src="assets/separuh-aku.mp3" loop preload="none"></audio>
-</div><script src="app.js"></script></body></html>
+<footer class="site-footer"><span>ANDRA & ZALFFA</span><span>MADE WITH ALL THE LITTLE LOVE ♡</span></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
